@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this experimental package, please cite the associated paper and repository."
+title: "MSF Topological Watchdog: Experimental Reproducibility Package"
+authors:
+  - family-names: "Dagha Namekong"
+    given-names: "Sinclair"
+  - family-names: "Wadoufey"
+    given-names: "Abbel"
+  - family-names: "Paul"
+    given-names: "Dayang"
+repository-code: "https://github.com/dbopsinclair/msf-topological-watchdog"
+version: "0.1.0"
+date-released: "2026-07-13"
+license: "MIT"

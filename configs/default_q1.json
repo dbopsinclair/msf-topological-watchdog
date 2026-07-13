@@ -1,0 +1,16 @@
+{
+  "runs": 30,
+  "n": 500,
+  "T": 600,
+  "warmup": 60,
+  "K": 50,
+  "kappa": 4.0,
+  "horizon": 10,
+  "avg_degree": 8,
+  "sigma": 0.02,
+  "phi": 0.6,
+  "topologies": "er,ba,ws,rgg",
+  "scenarios": "msf_critical_deletion,msf_weight_degradation,progressive_msf_weight_degradation,nearcritical_loss,msf_invisible_redundant_change,virtual_drift",
+  "skip_scalability": false,
+  "skip_figures": false
+}

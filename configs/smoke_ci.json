@@ -1,0 +1,16 @@
+{
+  "runs": 1,
+  "n": 30,
+  "T": 70,
+  "warmup": 10,
+  "K": 10,
+  "kappa": 4.0,
+  "horizon": 5,
+  "avg_degree": 4,
+  "sigma": 0.02,
+  "phi": 0.6,
+  "topologies": "er",
+  "scenarios": "msf_critical_deletion,virtual_drift",
+  "skip_scalability": true,
+  "skip_figures": true
+}
