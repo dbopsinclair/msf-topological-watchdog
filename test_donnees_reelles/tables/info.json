@@ -1,0 +1,53 @@
+{
+ "stations": 8502,
+ "edges": {
+  "road": 9196,
+  "knn": 30142
+ },
+ "types_2022": {
+  "Hazard": 7834,
+  "NoInj": 2619,
+  "UnknInj": 2085,
+  "1141": 1116,
+  "Other": 1037,
+  "Fire": 567,
+  "AHazard": 399,
+  "CarFire": 192
+ },
+ "cases_2022": {
+  "accidents >= 30 min": 2721,
+  "matched to a station": 2068,
+  "isolated with a control": 1137,
+  "used": 600
+ },
+ "types_2024": {
+  "Hazard": 7090,
+  "UnknInj": 2542,
+  "NoInj": 2509,
+  "1141": 1166,
+  "Other": 1090,
+  "Fire": 593,
+  "AHazard": 548,
+  "CarFire": 186
+ },
+ "cases_2024": {
+  "accidents >= 30 min": 3072,
+  "matched to a station": 2327,
+  "isolated with a control": 1306,
+  "used": 600
+ },
+ "median_subgraph": {
+  "n": {
+   "knn": 38.0,
+   "road": 28.0
+  },
+  "edges": {
+   "knn": 122.0,
+   "road": 28.0
+  },
+  "cycles": {
+   "knn": 85.0,
+   "road": 0.0
+  }
+ }
+}

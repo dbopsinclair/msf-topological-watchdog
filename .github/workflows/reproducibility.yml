@@ -8,7 +8,7 @@ on:
 jobs:
   tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -17,17 +17,17 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.13"
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -r requirements.txt pytest
 
-      - name: Run unit tests
+      - name: Run the tests
         run: |
           pytest -q
 
-      - name: Run smoke experiment
+      - name: Rebuild the tables from the raw outputs and compare them
         run: |
-          python scripts/run_smoke_experiment.py
+          python scripts/rebuild_tables.py

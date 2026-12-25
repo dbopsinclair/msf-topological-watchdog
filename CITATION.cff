@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this experimental package, please cite the associated paper and repository."
-title: "MSF Topological Watchdog: Experimental Reproducibility Package"
+message: "If you use this code or these results, please cite this repository and the associated article."
+title: "Minimum Spanning Forests for Event Detection, Fault Localization and Repair in Dynamic Weighted Graphs: A Critical Evaluation (code and results)"
+type: software
 authors:
   - family-names: "Dagha Namekong"
     given-names: "Sinclair"
@@ -9,6 +10,6 @@ authors:
   - family-names: "Paul"
     given-names: "Dayang"
 repository-code: "https://github.com/dbopsinclair/msf-topological-watchdog"
-version: "0.1.0"
-date-released: "2026-07-13"
-license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT

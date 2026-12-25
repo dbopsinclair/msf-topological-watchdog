@@ -1,0 +1,19 @@
+by declared type, node_order:
+                         n  speed        flow
+t                                            
+Coll/Dist               49   0.57   93.339996
+Conventional Highway   101   0.61   71.699997
+Fwy-Fwy                465   0.59   85.000000
+HOV                   2003   0.63  100.580002
+Mainline              8614   0.63   91.300003
+Off Ramp              2392   0.62   85.000000
+On Ramp               3348   0.62   94.190002
+expected share with speed if ramps/connectors have none 0.6343978317228376 observed 0.6254419043129861
+speed flag autocorr along columns [np.float64(-0.01), np.float64(0.004), np.float64(-0.0), np.float64(-0.003)]
+flow corr adjacent cols 0.6461655 random 0.64334476
+node_order: district runs 0.18820340580991102 first [1210574, 501021032, 314421, 10119710, 1211784, 819941, 1038410, 770545, 407290, 767801, 826548, 407153] mod 32768 [30926, 31080, 19509, 27166, 32136, 741, 22602, 16881, 14074, 14137, 7348, 13937]
+node_order == set order? False
+set(meta) phi speed~mainline -0.001
+set(sorted) phi speed~mainline 0.008
+district,id phi speed~mainline -0.007
+type phi speed~mainline 0.004

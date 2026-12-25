@@ -1,0 +1,106 @@
+## /tmp/w/confirm.npz
+0.02 d_H                      0.543 [0.509, 0.575] community_br=1.000 progressive_=0.042 random_edge_=1.000 random_node_=0.000 regional_lat=0.842 relay_failur=0.033 spatial_obst=0.883
+0.02 d_H | aretes             0.840 [0.815, 0.864] community_br=1.000 progressive_=0.042 random_edge_=1.000 random_node_=1.000 regional_lat=0.842 relay_failur=1.000 spatial_obst=1.000
+0.02 d_W                      0.746 [0.717, 0.776] community_br=1.000 progressive_=0.717 random_edge_=1.000 random_node_=0.408 regional_lat=0.950 relay_failur=0.242 spatial_obst=0.908
+0.02 d_W | aretes             0.952 [0.937, 0.965] community_br=1.000 progressive_=0.717 random_edge_=1.000 random_node_=1.000 regional_lat=0.950 relay_failur=1.000 spatial_obst=1.000
+0.02 score 0.7/0.3            0.563 [0.531, 0.598] community_br=1.000 progressive_=0.083 random_edge_=1.000 random_node_=0.008 regional_lat=0.900 relay_failur=0.033 spatial_obst=0.917
+0.02 score 0.7/0.3 | aretes   0.855 [0.832, 0.877] community_br=1.000 progressive_=0.083 random_edge_=1.000 random_node_=1.000 regional_lat=0.900 relay_failur=1.000 spatial_obst=1.000
+0.02 cout total               0.995 [0.990, 0.999] community_br=1.000 progressive_=0.967 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+0.02 cout total | aretes      0.995 [0.990, 0.999] community_br=1.000 progressive_=0.967 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 173/2 p=6.4e-49
+   McNemar d_W vs score 0.7/0.3: 157/3 p=9.3e-43
+   McNemar d_W vs cout total: 0/209 p=2.4e-63
+   McNemar d_W | aretes vs cout total | aretes: 0/36 p=2.9e-11
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 82/0 p=4.1e-25
+0.1 d_H                      0.573 [0.539, 0.605] community_br=1.000 progressive_=0.133 random_edge_=1.000 random_node_=0.017 regional_lat=0.867 relay_failur=0.067 spatial_obst=0.925
+0.1 d_H | aretes             0.857 [0.832, 0.880] community_br=1.000 progressive_=0.133 random_edge_=1.000 random_node_=1.000 regional_lat=0.867 relay_failur=1.000 spatial_obst=1.000
+0.1 d_W                      0.794 [0.767, 0.821] community_br=1.000 progressive_=0.783 random_edge_=1.000 random_node_=0.517 regional_lat=0.958 relay_failur=0.383 spatial_obst=0.917
+0.1 d_W | aretes             0.963 [0.950, 0.975] community_br=1.000 progressive_=0.783 random_edge_=1.000 random_node_=1.000 regional_lat=0.958 relay_failur=1.000 spatial_obst=1.000
+0.1 score 0.7/0.3            0.595 [0.562, 0.627] community_br=1.000 progressive_=0.242 random_edge_=1.000 random_node_=0.017 regional_lat=0.925 relay_failur=0.058 spatial_obst=0.925
+0.1 score 0.7/0.3 | aretes   0.881 [0.857, 0.902] community_br=1.000 progressive_=0.242 random_edge_=1.000 random_node_=1.000 regional_lat=0.925 relay_failur=1.000 spatial_obst=1.000
+0.1 cout total               0.998 [0.994, 1.000] community_br=1.000 progressive_=0.983 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+0.1 cout total | aretes      0.998 [0.994, 1.000] community_br=1.000 progressive_=0.983 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 193/7 p=2.9e-48
+   McNemar d_W vs score 0.7/0.3: 174/7 p=7.6e-43
+   McNemar d_W vs cout total: 0/171 p=6.7e-52
+   McNemar d_W | aretes vs cout total | aretes: 0/29 p=3.7e-09
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 69/0 p=3.4e-21
+0.5 d_H                      0.615 [0.583, 0.648] community_br=1.000 progressive_=0.258 random_edge_=1.000 random_node_=0.117 regional_lat=0.875 relay_failur=0.133 spatial_obst=0.925
+0.5 d_H | aretes             0.876 [0.852, 0.898] community_br=1.000 progressive_=0.258 random_edge_=1.000 random_node_=1.000 regional_lat=0.875 relay_failur=1.000 spatial_obst=1.000
+0.5 d_W                      0.850 [0.825, 0.874] community_br=1.000 progressive_=0.883 random_edge_=1.000 random_node_=0.658 regional_lat=0.958 relay_failur=0.517 spatial_obst=0.933
+0.5 d_W | aretes             0.977 [0.967, 0.987] community_br=1.000 progressive_=0.883 random_edge_=1.000 random_node_=1.000 regional_lat=0.958 relay_failur=1.000 spatial_obst=1.000
+0.5 score 0.7/0.3            0.636 [0.602, 0.669] community_br=1.000 progressive_=0.367 random_edge_=1.000 random_node_=0.083 regional_lat=0.933 relay_failur=0.133 spatial_obst=0.933
+0.5 score 0.7/0.3 | aretes   0.900 [0.880, 0.920] community_br=1.000 progressive_=0.367 random_edge_=1.000 random_node_=1.000 regional_lat=0.933 relay_failur=1.000 spatial_obst=1.000
+0.5 cout total               0.999 [0.996, 1.000] community_br=1.000 progressive_=0.992 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+0.5 cout total | aretes      0.999 [0.996, 1.000] community_br=1.000 progressive_=0.992 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 207/10 p=5.2e-49
+   McNemar d_W vs score 0.7/0.3: 193/13 p=2.7e-42
+   McNemar d_W vs cout total: 0/125 p=4.7e-38
+   McNemar d_W | aretes vs cout total | aretes: 0/18 p=7.6e-06
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 68/3 p=5.1e-17
+2 d_H                      0.693 [0.663, 0.725] community_br=1.000 progressive_=0.442 random_edge_=1.000 random_node_=0.242 regional_lat=0.917 relay_failur=0.317 spatial_obst=0.933
+2 d_H | aretes             0.908 [0.888, 0.927] community_br=1.000 progressive_=0.442 random_edge_=1.000 random_node_=1.000 regional_lat=0.917 relay_failur=1.000 spatial_obst=1.000
+2 d_W                      0.895 [0.873, 0.914] community_br=1.000 progressive_=0.942 random_edge_=1.000 random_node_=0.775 regional_lat=0.967 relay_failur=0.633 spatial_obst=0.950
+2 d_W | aretes             0.987 [0.979, 0.994] community_br=1.000 progressive_=0.942 random_edge_=1.000 random_node_=1.000 regional_lat=0.967 relay_failur=1.000 spatial_obst=1.000
+2 score 0.7/0.3            0.708 [0.675, 0.738] community_br=1.000 progressive_=0.567 random_edge_=1.000 random_node_=0.208 regional_lat=0.942 relay_failur=0.300 spatial_obst=0.942
+2 score 0.7/0.3 | aretes   0.930 [0.912, 0.946] community_br=1.000 progressive_=0.567 random_edge_=1.000 random_node_=1.000 regional_lat=0.942 relay_failur=1.000 spatial_obst=1.000
+2 cout total               0.999 [0.996, 1.000] community_br=1.000 progressive_=0.992 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+2 cout total | aretes      0.999 [0.996, 1.000] community_br=1.000 progressive_=0.992 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 192/22 p=4.6e-35
+   McNemar d_W vs score 0.7/0.3: 178/21 p=3.5e-32
+   McNemar d_W vs cout total: 0/87 p=1.3e-26
+   McNemar d_W | aretes vs cout total | aretes: 0/10 p=0.002
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 50/2 p=6.1e-13
+## /tmp/w/first.npz
+0.02 d_H                      0.552 [0.519, 0.586] community_br=0.992 progressive_=0.092 random_edge_=1.000 random_node_=0.017 regional_lat=0.858 relay_failur=0.033 spatial_obst=0.875
+0.02 d_H | aretes             0.849 [0.825, 0.873] community_br=0.992 progressive_=0.092 random_edge_=1.000 random_node_=1.000 regional_lat=0.858 relay_failur=1.000 spatial_obst=1.000
+0.02 d_W                      0.744 [0.715, 0.773] community_br=1.000 progressive_=0.725 random_edge_=1.000 random_node_=0.333 regional_lat=0.958 relay_failur=0.250 spatial_obst=0.942
+0.02 d_W | aretes             0.955 [0.940, 0.968] community_br=1.000 progressive_=0.725 random_edge_=1.000 random_node_=1.000 regional_lat=0.958 relay_failur=1.000 spatial_obst=1.000
+0.02 score 0.7/0.3            0.577 [0.544, 0.610] community_br=1.000 progressive_=0.158 random_edge_=1.000 random_node_=0.017 regional_lat=0.925 relay_failur=0.033 spatial_obst=0.908
+0.02 score 0.7/0.3 | aretes   0.869 [0.845, 0.893] community_br=1.000 progressive_=0.158 random_edge_=1.000 random_node_=1.000 regional_lat=0.925 relay_failur=1.000 spatial_obst=1.000
+0.02 cout total               0.992 [0.985, 0.998] community_br=1.000 progressive_=0.942 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+0.02 cout total | aretes      0.992 [0.986, 0.998] community_br=1.000 progressive_=0.942 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 165/4 p=9e-44
+   McNemar d_W vs score 0.7/0.3: 144/4 p=1.1e-37
+   McNemar d_W vs cout total: 0/208 p=4.9e-63
+   McNemar d_W | aretes vs cout total | aretes: 0/31 p=9.3e-10
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 72/0 p=4.2e-22
+0.1 d_H                      0.577 [0.543, 0.610] community_br=1.000 progressive_=0.158 random_edge_=1.000 random_node_=0.042 regional_lat=0.867 relay_failur=0.075 spatial_obst=0.900
+0.1 d_H | aretes             0.861 [0.837, 0.885] community_br=1.000 progressive_=0.158 random_edge_=1.000 random_node_=1.000 regional_lat=0.867 relay_failur=1.000 spatial_obst=1.000
+0.1 d_W                      0.785 [0.756, 0.812] community_br=1.000 progressive_=0.758 random_edge_=1.000 random_node_=0.450 regional_lat=0.958 relay_failur=0.383 spatial_obst=0.942
+0.1 d_W | aretes             0.960 [0.946, 0.973] community_br=1.000 progressive_=0.758 random_edge_=1.000 random_node_=1.000 regional_lat=0.958 relay_failur=1.000 spatial_obst=1.000
+0.1 score 0.7/0.3            0.600 [0.567, 0.635] community_br=1.000 progressive_=0.217 random_edge_=1.000 random_node_=0.050 regional_lat=0.933 relay_failur=0.075 spatial_obst=0.925
+0.1 score 0.7/0.3 | aretes   0.879 [0.856, 0.900] community_br=1.000 progressive_=0.217 random_edge_=1.000 random_node_=1.000 regional_lat=0.933 relay_failur=1.000 spatial_obst=1.000
+0.1 cout total               0.994 [0.988, 0.999] community_br=1.000 progressive_=0.958 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+0.1 cout total | aretes      0.994 [0.988, 0.999] community_br=1.000 progressive_=0.958 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 181/7 p=7.8e-45
+   McNemar d_W vs score 0.7/0.3: 163/8 p=1.1e-38
+   McNemar d_W vs cout total: 0/176 p=2.1e-53
+   McNemar d_W | aretes vs cout total | aretes: 0/29 p=3.7e-09
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 69/1 p=1.2e-19
+0.5 d_H                      0.615 [0.582, 0.648] community_br=1.000 progressive_=0.217 random_edge_=1.000 random_node_=0.100 regional_lat=0.917 relay_failur=0.142 spatial_obst=0.933
+0.5 d_H | aretes             0.876 [0.854, 0.898] community_br=1.000 progressive_=0.217 random_edge_=1.000 random_node_=1.000 regional_lat=0.917 relay_failur=1.000 spatial_obst=1.000
+0.5 d_W                      0.840 [0.815, 0.863] community_br=1.000 progressive_=0.825 random_edge_=1.000 random_node_=0.608 regional_lat=0.967 relay_failur=0.542 spatial_obst=0.942
+0.5 d_W | aretes             0.970 [0.958, 0.981] community_br=1.000 progressive_=0.825 random_edge_=1.000 random_node_=1.000 regional_lat=0.967 relay_failur=1.000 spatial_obst=1.000
+0.5 score 0.7/0.3            0.640 [0.606, 0.673] community_br=1.000 progressive_=0.358 random_edge_=1.000 random_node_=0.100 regional_lat=0.942 relay_failur=0.142 spatial_obst=0.942
+0.5 score 0.7/0.3 | aretes   0.900 [0.879, 0.920] community_br=1.000 progressive_=0.358 random_edge_=1.000 random_node_=1.000 regional_lat=0.942 relay_failur=1.000 spatial_obst=1.000
+0.5 cout total               0.996 [0.992, 1.000] community_br=1.000 progressive_=0.975 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+0.5 cout total | aretes      0.996 [0.992, 1.000] community_br=1.000 progressive_=0.975 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 206/17 p=2e-42
+   McNemar d_W vs score 0.7/0.3: 185/17 p=7.5e-37
+   McNemar d_W vs cout total: 0/131 p=7.3e-40
+   McNemar d_W | aretes vs cout total | aretes: 0/22 p=4.8e-07
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 60/1 p=5.4e-17
+2 d_H                      0.719 [0.689, 0.749] community_br=1.000 progressive_=0.492 random_edge_=1.000 random_node_=0.292 regional_lat=0.942 relay_failur=0.358 spatial_obst=0.950
+2 d_H | aretes             0.919 [0.900, 0.938] community_br=1.000 progressive_=0.492 random_edge_=1.000 random_node_=1.000 regional_lat=0.942 relay_failur=1.000 spatial_obst=1.000
+2 d_W                      0.894 [0.874, 0.913] community_br=1.000 progressive_=0.892 random_edge_=1.000 random_node_=0.750 regional_lat=0.967 relay_failur=0.692 spatial_obst=0.958
+2 d_W | aretes             0.980 [0.970, 0.988] community_br=1.000 progressive_=0.892 random_edge_=1.000 random_node_=1.000 regional_lat=0.967 relay_failur=1.000 spatial_obst=1.000
+2 score 0.7/0.3            0.724 [0.693, 0.754] community_br=1.000 progressive_=0.617 random_edge_=1.000 random_node_=0.217 regional_lat=0.983 relay_failur=0.300 spatial_obst=0.950
+2 score 0.7/0.3 | aretes   0.943 [0.926, 0.958] community_br=1.000 progressive_=0.617 random_edge_=1.000 random_node_=1.000 regional_lat=0.983 relay_failur=1.000 spatial_obst=1.000
+2 cout total               0.999 [0.996, 1.000] community_br=1.000 progressive_=0.992 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+2 cout total | aretes      0.999 [0.996, 1.000] community_br=1.000 progressive_=0.992 random_edge_=1.000 random_node_=1.000 regional_lat=1.000 relay_failur=1.000 spatial_obst=1.000
+   McNemar d_W vs d_H: 177/30 p=1.5e-26
+   McNemar d_W vs score 0.7/0.3: 173/30 p=1.2e-25
+   McNemar d_W vs cout total: 0/88 p=6.5e-27
+   McNemar d_W | aretes vs cout total | aretes: 0/16 p=3.1e-05
+   McNemar d_W | aretes vs score 0.7/0.3 | aretes: 36/5 p=7.8e-07

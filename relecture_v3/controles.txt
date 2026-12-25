@@ -1,0 +1,123 @@
+Relancer robust.py (grid118, grid300, n1000) : cal, events, loc, repair identiques octet par octet aux fichiers de resultats_bruts.tar.gz. Blocs strength, n250, n2000, grid1354 et etape n1 : non relances.
+Tables S5 et S6 comparees aux CSV de robustesse/tables : 1404 valeurs, 0 ecart ; etoiles de significativite conformes.
+
+       block drift             scenario  extent     k    MSF  MSF_cheapest    CAD  Changed_cheapest
+2    grid118   low   hop_region_failure    0.08   2.0  0.157         0.155  0.175             0.155
+3    grid118   low   hop_region_failure    0.02   1.0  0.345         0.406  0.387             0.389
+4    grid118   low  random_edge_failure    0.08   2.0  0.324         0.347  0.322             0.347
+5    grid118   low  random_edge_failure    0.02   1.0  0.531         0.528  0.447             0.528
+8    grid118   mid   hop_region_failure    0.08   2.0  0.121         0.168  0.196             0.172
+9    grid118   mid   hop_region_failure    0.02   1.0  0.459         0.361  0.372             0.423
+10   grid118   mid  random_edge_failure    0.08   2.0  0.341         0.381  0.232             0.361
+11   grid118   mid  random_edge_failure    0.02   1.0  0.511         0.465  0.497             0.492
+14  grid1354   low   hop_region_failure    0.08  17.0  0.039         0.047  0.158             0.047
+15  grid1354   low   hop_region_failure    0.02   4.0  0.061         0.048  0.165             0.050
+16  grid1354   low  random_edge_failure    0.08  17.0  0.167         0.186  0.171             0.186
+17  grid1354   low  random_edge_failure    0.02   4.0  0.212         0.204  0.200             0.202
+20  grid1354   mid   hop_region_failure    0.08  17.0  0.039         0.053  0.153             0.053
+21  grid1354   mid   hop_region_failure    0.02   4.0  0.055         0.070  0.171             0.071
+22  grid1354   mid  random_edge_failure    0.08  17.0  0.191         0.185  0.170             0.182
+23  grid1354   mid  random_edge_failure    0.02   4.0  0.170         0.182  0.163             0.178
+26   grid300   low   hop_region_failure    0.08   4.0  0.057         0.220  0.201             0.228
+27   grid300   low   hop_region_failure    0.02   1.0  0.102         0.178  0.214             0.187
+28   grid300   low  random_edge_failure    0.08   4.0  0.139         0.315  0.304             0.314
+29   grid300   low  random_edge_failure    0.02   1.0  0.180         0.364  0.303             0.366
+32   grid300   mid   hop_region_failure    0.08   4.0  0.055         0.138  0.164             0.161
+33   grid300   mid   hop_region_failure    0.02   1.0  0.088         0.151  0.187             0.171
+34   grid300   mid  random_edge_failure    0.08   4.0  0.150         0.326  0.301             0.326
+35   grid300   mid  random_edge_failure    0.02   1.0  0.180         0.201  0.267             0.283
+synth {'MSF': 0.219, 'MSF_cheapest': 0.197, 'CAD': 0.218, 'Changed_cheapest': 0.278} grid removal {'MSF': 0.195, 'MSF_cheapest': 0.237, 'CAD': 0.247, 'Changed_cheapest': 0.245}
+                            P_in_F  leaving  reference_F1     sh
+block    drift multiplier                                       
+grid118  low   1.20          8.733    0.400         0.552  0.046
+               1.80          8.733    1.200         0.552  0.137
+         mid   1.20          8.667    0.333         0.549  0.038
+               1.80          8.667    1.200         0.549  0.138
+grid1354 low   1.20         98.900    1.833         0.590  0.019
+               1.80         98.900    6.300         0.590  0.064
+         mid   1.20         99.967    1.667         0.593  0.017
+               1.80         99.967    6.133         0.593  0.061
+grid300  low   1.20         22.233    0.667         0.572  0.030
+               1.80         22.233    1.867         0.572  0.084
+         mid   1.20         22.700    0.700         0.577  0.031
+               1.80         22.700    1.767         0.577  0.078
+n1000    low   1.80         66.183   57.942         0.287  0.875
+n2000    low   1.80        132.156  114.294         0.284  0.865
+n250     low   1.80         17.450   16.008         0.284  0.917
+strength high  1.05         33.254    4.587         0.283  0.138
+               1.10         33.254    8.679         0.283  0.261
+               1.20         33.254   15.046         0.283  0.452
+               1.40         33.254   23.629         0.283  0.711
+               1.80         33.254   29.746         0.283  0.894
+         low   1.05         34.346    4.762         0.285  0.139
+               1.10         34.346    9.279         0.285  0.270
+               1.20         34.346   16.183         0.285  0.471
+               1.40         34.346   25.325         0.285  0.737
+               1.80         34.346   30.958         0.285  0.901
+         mid   1.05         34.250    4.496         0.291  0.131
+               1.10         34.250    8.675         0.291  0.253
+               1.20         34.250   15.646         0.291  0.457
+               1.40         34.250   24.979         0.291  0.729
+               1.80         34.250   30.688         0.291  0.896
+
+Fref = 2a/(2a+p) ; Fexact = 2|I-|/(|I-|+|I+|+p) ; F1 = certificat observe (derive faible)
+['MSF', 'MSF_leaving', 'CAD', 'EdgeDiff', 'CAD_k', 'EdgeDiff_k', 'CAD_l', 'EdgeDiff_l']
+Length: 8, dtype: str <StringArray>
+['phys', 'impact']
+Length: 2, dtype: str
+9560
+                                                                Fref  Fexact     F1  leaving  entering        P   P_in_F
+block    drift scenario                     extent multiplier                                                           
+grid118  low   hop_region_cost              0.080  1.20        0.552   0.048  0.048    0.400     0.400   14.000    8.733
+                                                   1.80        0.552   0.135  0.134    1.200     1.200   14.000    8.733
+               hop_region_failure           0.020  0.00        0.546   0.639  0.623    2.667     1.400    4.000    2.667
+                                            0.080  0.00        0.548   0.666  0.660    8.700     3.167   14.000    8.700
+               random_edge_failure          0.020  0.00        0.554   0.570  0.557    2.633     2.400    4.000    2.633
+                                            0.080  0.00        0.559   0.583  0.579    9.000     7.700   14.000    9.000
+grid1354 low   hop_region_cost              0.080  1.20        0.590   0.026  0.026    1.833     1.833  137.000   98.900
+                                                   1.80        0.590   0.084  0.082    6.300     6.300  137.000   98.900
+               hop_region_failure           0.020  0.00        0.584   0.755  0.723   24.033     5.633   34.000   24.033
+                                            0.080  0.00        0.592   0.793  0.785   99.500    14.567  137.000   99.500
+               random_edge_failure          0.020  0.00        0.603   0.699  0.676   26.033    14.333   34.000   26.033
+                                            0.080  0.00        0.612   0.721  0.715  108.000    54.767  137.000  108.000
+grid300  low   hop_region_cost              0.080  1.20        0.572   0.037  0.039    0.667     0.667   33.000   22.233
+                                                   1.80        0.572   0.099  0.099    1.867     1.867   33.000   22.233
+               hop_region_failure           0.020  0.00        0.590   0.746  0.696    5.967     1.900    8.000    5.967
+                                            0.080  0.00        0.584   0.773  0.761   23.433     4.000   33.000   23.433
+               random_edge_failure          0.020  0.00        0.590   0.659  0.623    5.900     3.900    8.000    5.900
+                                            0.080  0.00        0.589   0.656  0.648   23.767    15.633   33.000   23.767
+n1000    low   community_bridge_degradation 0.080  1.80        0.283   0.276  0.268   66.433    66.433  360.083   69.100
+               random_edge_failure          0.080  0.00        0.281   0.281  0.275   78.250    78.175  479.683   78.250
+               regional_latency_shift       0.080  1.80        0.291   0.261  0.251   49.450    49.450  396.058   63.267
+               spatial_obstacle             0.080  0.00        0.287   0.289  0.277   63.533    53.042  396.892   63.533
+n2000    low   community_bridge_degradation 0.080  1.80        0.285   0.278  0.270  129.625   129.625  655.738  134.300
+               random_edge_failure          0.080  0.00        0.286   0.286  0.280  160.075   159.825  970.588  160.075
+               regional_latency_shift       0.080  1.80        0.283   0.250  0.241   98.962    98.962  816.600  130.012
+               spatial_obstacle             0.080  0.00        0.285   0.287  0.272  120.050    94.225  771.850  120.050
+n250     low   community_bridge_degradation 0.080  1.80        0.284   0.277  0.272   18.450    18.450  109.475   19.158
+               random_edge_failure          0.080  0.00        0.291   0.291  0.286   20.225    20.200  114.233   20.225
+               regional_latency_shift       0.080  1.80        0.283   0.260  0.255   13.567    13.567   95.300   15.742
+               spatial_obstacle             0.080  0.00        0.273   0.275  0.264   14.975    13.483   89.558   14.975
+strength low   community_bridge_degradation 0.080  1.05        0.282   0.054  0.052    5.483     5.483  203.883   36.467
+                                                   1.10        0.282   0.101  0.098   10.808    10.808  203.883   36.467
+                                                   1.20        0.282   0.165  0.160   18.717    18.717  203.883   36.467
+                                                   1.40        0.282   0.238  0.232   29.233    29.233  203.883   36.467
+                                                   1.80        0.282   0.274  0.267   34.983    34.983  203.883   36.467
+               random_edge_failure          0.005  0.00        0.266   0.266  0.193    2.567     2.567   14.750    2.567
+                                            0.010  0.00        0.271   0.271  0.228    4.825     4.825   29.500    4.825
+                                            0.020  0.00        0.278   0.278  0.254    9.783     9.775   59.000    9.783
+                                            0.040  0.00        0.284   0.284  0.271   19.858    19.825  117.750   19.858
+                                            0.080  0.00        0.284   0.284  0.279   39.608    39.583  235.858   39.608
+               regional_latency_shift       0.080  1.05        0.288   0.050  0.049    4.042     4.042  200.508   32.225
+                                                   1.10        0.288   0.095  0.090    7.750     7.750  200.508   32.225
+                                                   1.20        0.288   0.156  0.149   13.650    13.650  200.508   32.225
+                                                   1.40        0.288   0.224  0.215   21.417    21.417  200.508   32.225
+                                                   1.80        0.288   0.264  0.255   26.933    26.933  200.508   32.225
+               spatial_obstacle             0.005  0.00        0.281   0.281  0.203    2.667     2.667   14.717    2.667
+                                            0.010  0.00        0.277   0.277  0.230    4.950     4.917   29.317    4.950
+                                            0.020  0.00        0.281   0.282  0.255    9.675     9.367   57.833    9.675
+                                            0.040  0.00        0.282   0.283  0.267   17.900    16.450  110.692   17.900
+                                            0.080  0.00        0.284   0.285  0.273   31.033    26.892  196.258   31.033
+conditions F1>Fref 18 by {'grid1354': 7, 'grid300': 6, 'grid118': 5}
+cost conds 48 MSF>comb 20 MSF<comb 22 removals MSF<comb 38 60 MSF>CAD 0 MSF>EdgeDiff 1 means {'hit_MSFscore': 0.624, 'hit_combined': 0.817, 'hit_Lambda2': 0.726, 'hit_EdgeCount': 0.556, 'hit_CAD': 0.961, 'hit_DeltaCon': 0.825, 'hit_DeltaConFixEps': 0.916, 'hit_EdgeDiff': 0.933}
+                 count  mean  std   min   25%   50%   75%   max

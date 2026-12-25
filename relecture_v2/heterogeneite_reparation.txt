@@ -1,0 +1,30 @@
+topology ba MSF- CAD (np.float64(0.049), array([0.021, 0.072])) wins 110 / 120 p 3.1373643627533753e-12
+topology er MSF- CAD (np.float64(0.006), array([-0.02 ,  0.029])) wins 102 / 120 p 7.236737257842848e-07
+topology rgg MSF- CAD (np.float64(0.149), array([0.126, 0.172])) wins 112 / 120 p 6.253718746765782e-20
+topology ws MSF- CAD (np.float64(-0.053), array([-0.081, -0.028])) wins 42 / 120 p 0.00025624002597575147
+topology ba MSF- Changed_cheapest (np.float64(-0.099), array([-0.123, -0.079])) wins 7 / 120 p 1.1862510217384544e-20
+topology er MSF- Changed_cheapest (np.float64(-0.083), array([-0.109, -0.06 ])) wins 7 / 120 p 1.0149982318055739e-18
+topology rgg MSF- Changed_cheapest (np.float64(0.016), array([0.001, 0.032])) wins 54 / 120 p 0.6905799856763388
+topology ws MSF- Changed_cheapest (np.float64(-0.058), array([-0.087, -0.035])) wins 40 / 120 p 4.7514894000752995e-07
+scenario community_bridge_degradation MSF- CAD (np.float64(0.082), array([0.063, 0.101])) wins 99 / 120 p 8.576528672271794e-14
+scenario random_edge_failure MSF- CAD (np.float64(0.053), array([0.043, 0.062])) wins 101 / 120 p 3.4812290872635067e-15
+scenario regional_latency_shift MSF- CAD (np.float64(-0.011), array([-0.039,  0.015])) wins 80 / 120 p 0.004381146993764392
+scenario spatial_obstacle MSF- CAD (np.float64(0.027), array([-0.018,  0.07 ])) wins 86 / 120 p 0.0018467250762491329
+scenario community_bridge_degradation MSF- Changed_cheapest (np.float64(-0.024), array([-0.029, -0.018])) wins 28 / 120 p 9.823873755613146e-12
+scenario random_edge_failure MSF- Changed_cheapest (np.float64(-0.035), array([-0.043, -0.028])) wins 21 / 120 p 5.6410965260670055e-14
+scenario regional_latency_shift MSF- Changed_cheapest (np.float64(-0.088), array([-0.114, -0.065])) wins 20 / 120 p 2.1925949892672885e-15
+scenario spatial_obstacle MSF- Changed_cheapest (np.float64(-0.077), array([-0.116, -0.041])) wins 39 / 120 p 0.00021080789105833262
+MSF list<20: 0.10833333333333334 {'ba': 0.10833333333333334, 'er': 0.16666666666666666, 'rgg': 0.016666666666666666, 'ws': 0.14166666666666666} useful 18.566666666666666
+n_ranked {'ba': 39.5, 'er': 39.5, 'rgg': 37.0, 'ws': 39.0} {'ba': 159.0, 'er': 158.0, 'rgg': 458.0, 'ws': 160.0}
+<40 0.5145833333333333
+eff loss {'count': 480.0, 'mean': 0.0331, 'std': 0.0166, 'min': 0.0006, '25%': 0.0255, '50%': 0.0317, '75%': 0.0393, 'max': 0.1082}
+    truth topology    CAD  CAD_oracleK  DeltaConAttr  DeltaConAttrFixEps  DeltaConAttr_oracleK  EdgeDiff  EdgeDiff_oracleK    MSF
+0  impact       ba  0.278        0.402         0.287               0.287                 0.341     0.287             0.137  0.720
+1  impact       er  0.276        0.412         0.286               0.286                 0.410     0.286             0.148  0.715
+2  impact      rgg  0.099        0.249         0.111               0.111                 0.230     0.111             0.050  0.556
+3  impact       ws  0.274        0.394         0.289               0.289                 0.408     0.289             0.157  0.700
+4    phys       ba  0.809        0.922         0.857               0.857                 0.786     0.857             0.939  0.253
+5    phys       er  0.822        0.931         0.857               0.857                 0.820     0.857             0.938  0.258
+6    phys      rgg  0.819        0.977         0.857               0.857                 0.912     0.857             0.947  0.096
+7    phys       ws  0.809        0.932         0.857               0.857                 0.798     0.857             0.941  0.255
+{'TotalCost': (601,), 'MeanCost': (601,), 'EdgeCount': (601,), 'MSFCost': (601,), 'SpectralLambda2': (601,), 'LaplacianFrobenius': (601,), 'd_H': (601,), 'd_W': (601,), 'd_rho': (601,), 'DeltaTopo_MSF': (601,), 'DeltaTopo_Rho': (601,)}
