@@ -16,11 +16,6 @@ LOC, ROB, SUM, EXT, V5, CONF = (ROOT / d for d in ("test_lambda2_msf", "robustes
 ROAD = ROOT / "test_donnees_reelles/tables"
 
 
-# The stored intervals of this table were computed with the files read in the order given by the file system, which was not recorded.
-# The bootstrap depends on that order. The files are now read in sorted order: the bounds move by less than 0.001, everything else is unchanged.
-BOOTSTRAP = {"localization_onset.csv": (["lo", "hi"], .002)}
-
-
 def run(script, *args):
     t = time.time(); log = WORK / f"log_{Path(script).stem}_{Path(str(args[0])).name}.txt"
     with open(log, "w") as f: code = subprocess.run([sys.executable, script, *map(str, args)], cwd=WORK, stdout=f, stderr=subprocess.STDOUT).returncode
@@ -29,14 +24,14 @@ def run(script, *args):
 
 
 def compare(new, ref):
-    """Largest absolute difference per numeric column of two CSV files; infinite if the layout or the text differs."""
+    """Largest absolute difference between two CSV files; infinite if the layout or the text differs."""
     a, b = pd.read_csv(new), pd.read_csv(ref)
-    if list(a) != list(b) or len(a) != len(b): return pd.Series([np.inf])
+    if list(a) != list(b) or len(a) != len(b): return np.inf
     num = [c for c in a if pd.api.types.is_numeric_dtype(a[c]) and pd.api.types.is_numeric_dtype(b[c])]
-    if not a.drop(columns=num).astype(str).equals(b.drop(columns=num).astype(str)): return pd.Series([np.inf])
+    if not a.drop(columns=num).astype(str).equals(b.drop(columns=num).astype(str)): return np.inf
     x, y = a[num].astype(float).values, b[num].astype(float).values
-    if (np.isnan(x) != np.isnan(y)).any(): return pd.Series([np.inf])
-    d = np.abs(np.where((x == y) | np.isnan(x), 0, x - y)); return pd.DataFrame(d, columns=num).max()
+    if (np.isnan(x) != np.isnan(y)).any(): return np.inf
+    d = np.abs(np.where((x == y) | np.isnan(x), 0, x - y)); return d.max() if d.size else 0.0
 
 
 def main():
@@ -64,8 +59,7 @@ def main():
             r = next((w / p.name for w in where if (w / p.name).exists()), None)
             if p.name == "repair_runs.csv": continue
             if r is None: print(f"  no stored table for {d}/{p.name}"); bad += 1; continue
-            x = compare(p, r); cols, tol = BOOTSTRAP.get(p.name, ([], 0)); b = x[x.index.isin(cols)].max() if cols else 0; x = x[~x.index.isin(cols)].max(); n += 1; bad += not (x <= 1e-9 and b <= tol)
-            print(f"  {x:8.1e}  {r.relative_to(ROOT)}" + (f"   (bootstrap bounds {', '.join(cols)}: {b:.1e}, accepted up to {tol})" if cols else ""))
+            x = compare(p, r); n += 1; bad += not x <= 1e-9; print(f"  {x:8.1e}  {r.relative_to(ROOT)}")
     print(f"\n{n} tables compared, {bad} problem(s)"); return int(bad > 0)
 
 
