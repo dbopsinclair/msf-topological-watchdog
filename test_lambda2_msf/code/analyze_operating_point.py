@@ -15,7 +15,7 @@ B = {}
 for p in sorted(res.glob("bench_*.npz")):
     s, tp, r = p.stem[6:].rsplit("_", 2); z = np.load(p); B[s, tp, int(r)] = (z["S"], int(z["ts"]))
 key = ["scenario", "topology", "run"]
-loc = pd.concat([pd.read_pickle(p) for p in res.glob("loc_*.pkl")]); loc = loc[(loc["mode"] == "far") & (loc.localizer == "MSF") & (loc.truth == "impact") & (loc.truth_size > 0)].set_index(key + ["t"]).F1
+loc = pd.concat([pd.read_pickle(p) for p in sorted(res.glob("loc_*.pkl"))]); loc = loc[(loc["mode"] == "far") & (loc.localizer == "MSF") & (loc.truth == "impact") & (loc.truth_size > 0)].set_index(key + ["t"]).F1
 valid = set(loc.index.droplevel("t"))
 def ev(f):
     """f(topology, channel) -> threshold"""

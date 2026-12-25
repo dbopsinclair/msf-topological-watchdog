@@ -56,7 +56,7 @@ for mo in thr:
 T = pd.DataFrame(t); T["p_holm"] = T.groupby("mode").p.transform(holm); T.to_csv(out / "detection_mcnemar.csv", index=False)
 
 # --- localisation
-L = pd.concat([pd.read_pickle(p) for p in res.glob("loc_*.pkl")]); L = L[L.truth_size > 0]
+L = pd.concat([pd.read_pickle(p) for p in sorted(res.glob("loc_*.pkl"))]); L = L[L.truth_size > 0]
 c = L[(L["mode"] == "far") & (L.t == L.t_star)]
 def summ(g): m, l, h, n = ci(g.F1); return pd.Series(dict(n=n, P=g.P.mean(), R=g.R.mean(), F1=m, lo=l, hi=h, size=g["size"].median()))
 c[c.scenario != "progressive_regional_latency"].groupby(["truth", "localizer"])[["P", "R", "F1", "size"]].apply(summ).to_csv(out / "localization_common_time.csv")

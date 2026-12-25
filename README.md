@@ -17,7 +17,7 @@ pytest -q                          # under a minute: simulates two streams again
 python scripts/rebuild_tables.py   # about 3 minutes on 4 cores: recomputes 38 tables from the raw outputs and compares them
 ```
 
-`rebuild_tables.py` writes only in `work/` and returns an error if a table differs from the stored one. Do not start it from inside another folder of the repository.
+`rebuild_tables.py` writes only in `work/` and returns an error if a table differs from the stored one. One exception is accepted and displayed: the bootstrap bounds of `redaction_article1/confirmation/localization_onset.csv` (Table 4) were first computed with the files read in an unrecorded order. The files are now read in sorted order, which moves these bounds by less than 0.001; the means are unchanged. The first campaign's localization intervals can move for the same reason.
 
 ## Contents
 

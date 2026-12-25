@@ -24,7 +24,7 @@ for p in sorted(res.glob("bench_*.npz")):
             rows.append(o)
 A = pd.DataFrame(rows); A.to_csv(out / "detection_runs.csv", index=False)
 E = A[A.scenario != "virtual_drift"]; V = A[A.scenario == "virtual_drift"]
-L = pd.concat([pd.read_pickle(p) for p in res.glob("loc_*.pkl")]); L = L[(L.truth_size > 0) & (L["mode"] == "far")]
+L = pd.concat([pd.read_pickle(p) for p in sorted(res.glob("loc_*.pkl"))]); L = L[(L.truth_size > 0) & (L["mode"] == "far")]
 M = L[(L.localizer == "MSF") & (L.truth == "impact")].set_index(key + ["t"]).F1.sort_index(); valid = set(M.index.droplevel("t"))
 t = []
 for mode in TH:
