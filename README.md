@@ -1,128 +1,90 @@
-# MSF Topological Watchdog — Experimental Reproducibility Package
+# Minimum Spanning Forests for Event Detection, Fault Localization and Repair in Dynamic Weighted Graphs: A Critical Evaluation
 
-This repository contains the experimental reproducibility package for the paper:
+Code, protocols, result tables and raw simulation outputs of the article by Sinclair Dagha Namekong, Abbel Wadoufey and Dayang Paul.
 
-**Selective Topological Event Detection via Minimum Spanning Forests in Dynamic Graphs**
+The article asks whether the changes of a minimum spanning forest (MSF) tell when a weighted graph changed, what caused the change, and what to repair first. In the settings tested, the MSF did not replace a detector, a fault locator or a repair policy. The unfavorable results are all included here.
 
-The repository is intentionally focused on experiments. It does **not** contain the LaTeX manuscript sources. It contains only the code, tests, configurations, and scripts needed to reproduce the synthetic benchmark tables and figures.
+## Quick check
 
-## What is tested?
-
-The code evaluates a selective topological watchdog based on the canonical Minimum Spanning Forest (MSF). The method is designed to detect **MSF-visible structural ruptures**, not arbitrary dynamic-graph distribution shifts.
-
-The strict mode uses
-
-\[
-\Delta_{\mathrm{Topo}}^{\mathrm{MSF}}(t)
-=
-\alpha_H d_H(t)+\alpha_W d_W(t),
-\quad \alpha_\rho=0.
-\]
-
-The redundancy-aware mode adds the exploratory replacement-margin term \(d_\rho(t)\).
-
-## Repository structure
-
-```text
-.
-├── experiments_watchdog_q1.py       # Main experimental benchmark
-├── configs/
-│   ├── default_q1.json              # Full benchmark configuration
-│   └── smoke_ci.json                # Fast CI configuration
-├── scripts/
-│   ├── run_smoke_experiment.py      # Reviewer/CI smoke run
-│   └── run_full_experiments.py      # Full benchmark run
-├── tests/
-│   └── test_watchdog_core.py        # Unit tests
-├── .github/workflows/
-│   └── reproducibility.yml          # GitHub Actions workflow
-├── requirements.txt
-├── README_REVIEWER.md
-├── CITATION.cff
-└── LICENSE
-```
-
-## Installation
+Python 3.13; versions are pinned in `requirements.txt`.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate      # Linux/macOS
-# .venv\Scripts\activate       # Windows PowerShell
+source .venv/bin/activate        # Windows PowerShell: .venv\Scripts\activate
+pip install -r requirements.txt pytest
 
-python -m pip install --upgrade pip
-pip install -r requirements.txt
+pytest -q                          # under a minute: simulates two streams again and compares them with the stored outputs
+python scripts/rebuild_tables.py   # about 3 minutes on 4 cores: recomputes 38 tables from the raw outputs and compares them
 ```
 
-## Quick reviewer test
+`rebuild_tables.py` writes only in `work/` and returns an error if a table differs from the stored one. The first campaign's localization intervals can move by about 0.001 when it is simulated again (see `CHANGELOG.md`).
+
+## Contents
+
+Table letters are those of the S1 File; A to M correspond to Tables S1 to S13 of the supplement.
+
+| Folder | Content | Used for |
+|---|---|---|
+| `test_lambda2_msf/` | simulator, detectors, localizers; first campaign | Tables A to C, 4 (last column) |
+| `redaction_article1/confirmation/` | confirmatory campaign, new seeds | Tables 4, 5, A, B |
+| `temoin_somme_couts/` | terms of the MSF score, controls without a graph, compensated events, drift-free cause score | Tables 2, 3, 8 (F0), 9 (intervals by day), E, F, J; Figures 2 and 4 |
+| `test_critere_externe/` | repair task | Tables 6 and 7, Figure 3 |
+| `robustesse/` | 108 conditions, power-grid topologies | Tables 8, E to I, M, Figures 4 and 5 |
+| `test_donnees_reelles/` | road accidents | Table 9 |
+| `relecture_v2/`, `relecture_v3/` | additional checks, made after the results were known | Components of the score and repair task, Tables 7 and D |
+| `complements_v5/` | additional controls: thresholds on separate streams, CUSUM, detection delay, random ties | Detection and repair task, Tables K and L |
+| `figures/` | scripts of the figures; `make_example.py` computes the small example of the introduction | Figures 1 to 5 |
+| `raw/` | per-stream outputs of the confirmatory and robustness campaigns; per-stream table and event-free calibration streams of the first campaign; 240 separate event-free streams (`calibration_v5.npz`) | Input of `rebuild_tables.py`; forest changes without any event |
+| `tests/`, `scripts/` | automatic checks | |
+| `previous_version/` | package published here in July 2026 for an earlier version of the article | Not used by the article |
+
+The folder notes (`LISEZMOI.md`) and protocols (`PROTOCOLE.md`) are in French.
+
+## What can be recomputed
+
+| Results | How |
+|---|---|
+| Confirmatory campaign, robustness, repair, additional controls, road intervals by day | `scripts/rebuild_tables.py`, from the stored outputs |
+| Figures | `python figures/make_figures.py . <out dir>` and `python figures/make_example.py <out dir>` |
+| First campaign (`test_lambda2_msf/tables/`) | simulate it again, about 45 minutes on 4 cores: see its `LISEZMOI.md`. Its per-stream outputs are not stored here |
+| Compensated events | simulate them again, about 6 minutes on 4 cores (below) |
+| Road accidents | download the data first (below) |
+
+## Run the simulations again
+
+The programs share the simulator, so copy them into one folder:
 
 ```bash
-pytest -q
-python scripts/run_smoke_experiment.py
+mkdir -p work/new
+cp */code/*.py test_lambda2_msf/code/cfg.json work/new/
+cd work/new
+python robust.py cal out && python robust.py event out && python robust.py n1 out   # add --only grid118 for a run of a few seconds
+python compensated.py out_compensated 30
+python external.py ../../test_lambda2_msf/tables/thresholds.json repair_runs.csv
 ```
 
-Expected output:
+For the confirmatory campaign and the other experiments, follow the `LISEZMOI.md` of each folder.
 
-```text
-results_smoke/
-├── experiment_config.json
-├── tables/
-│   └── all_raw_results.csv
-└── ...
-```
+All seeds are fixed in the code. Offsets: first campaign 10 000; confirmatory campaign 50 000 000; repair task 60 000 000; robustness 70 000 000; compensated events 90 000 000; separate event-free streams 110 000 000.
 
-## Full synthetic benchmark
+## Protocols
 
-```bash
-python scripts/run_full_experiments.py
-```
+`test_critere_externe/PROTOCOLE.md`, `robustesse/PROTOCOLE.md`, `temoin_somme_couts/PROTOCOLE.md` and `complements_v5/PROTOCOLE.md` were written before the corresponding main runs. They were not registered publicly before these runs, so this order cannot be verified independently. Deviations are stated in the files.
 
-or directly:
+## Third-party data
 
-```bash
-python experiments_watchdog_q1.py \
-  --runs 30 \
-  --n 500 \
-  --T 600 \
-  --warmup 60 \
-  --K 50 \
-  --kappa 4.0 \
-  --horizon 10 \
-  --avg_degree 8 \
-  --sigma 0.02 \
-  --phi 0.6 \
-  --topologies er,ba,ws,rgg \
-  --outdir results_q1
-```
+**Road data.** The traffic speeds and incidents are those of TraffiDent (also named XTraffic), distributed under CC BY-NC 4.0. They are **not** redistributed here. To obtain them, use the [Kaggle archive](https://www.kaggle.com/datasets/gpxlcj/xtraffic), version 5 (about 10 GB), or the scripts `zipget.py` and `getall.sh` in `test_donnees_reelles/code/`, which download only the files needed. The steps are in `test_donnees_reelles/LISEZMOI.md`. The source must be credited, and commercial use is not allowed. The article excludes the traffic files of 2023, for the reason given in that note.
 
-For a more stable final benchmark, use `--runs 50`.
+**Power grids.** The test cases come with the `matpower` package and are not copied here.
 
-## Main outputs
+## Baselines
 
-The benchmark writes:
+CAD and DeltaCon were reimplemented from the publications. The authors' code was not used.
 
-```text
-results_q1/
-├── experiment_config.json
-├── tables/
-│   ├── all_raw_results.csv
-│   ├── raw_*.csv
-│   ├── table_*.csv
-│   └── table_*.tex
-└── figures/
-    ├── score_dynamics_modes.pdf
-    └── scalability_throughput.pdf
-```
+## License
 
-## Methodological note
-
-The repository distinguishes three evaluation regimes:
-
-1. **MSF-visible ruptures**: events that directly affect the critical MSF skeleton.
-2. **Near-critical redundancy loss**: exploratory tests for replacement-margin monitoring.
-3. **MSF-invisible redundant-region changes**: stress tests where the strict MSF detector is expected to remain selective.
-
-Thus, the repository supports the paper's central claim: the method is a **selective, calibrated, localizable MSF-visible watchdog**, not a universal graph change-point detector.
+The code is under the MIT License (see `LICENSE`). The files in `test_donnees_reelles/tables/`, `test_donnees_reelles/tables_2023_non_alignees/` and the `road_*.csv` files of other folders are statistics computed from TraffiDent: they contain no original traffic record, and the non-commercial terms of that data set should be respected when reusing them.
 
 ## Citation
 
-Please cite the paper and this repository using the metadata in `CITATION.cff`.
+See `CITATION.cff`.

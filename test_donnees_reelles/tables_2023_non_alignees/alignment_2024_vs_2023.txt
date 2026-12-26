@@ -1,0 +1,16 @@
+random 5000 median residual flow corr 0.094
+dis_matrix (16972, 16972) float64
+dis_matrix nearest 2958 median residual flow corr 0.085
+  km between matrix neighbours if rows = node_order 0.56
+  km between matrix neighbours if rows = meta 284.08
+  km between matrix neighbours if rows = sorted 323.36
+adj_matrix (16972, 16972) float64
+adj_matrix nearest 2927 median residual flow corr 0.096
+  km between matrix neighbours if rows = node_order 0.56
+  km between matrix neighbours if rows = meta 229.81
+  km between matrix neighbours if rows = sorted 266.33
+best partner corr, quartiles [0.38 0.81 0.95]
+2024: rows with any flow 0.832076361065284 steps with any 0.14285714285714285 fill in active rows 0.13877796492245578
+2024 node_order {'Coll/Dist': {'act': 0.43, 'sp': 0.0, 'fl': 38.0}, 'Conventional Highway': {'act': 0.93, 'sp': 0.0, 'fl': 38.5}, 'Fwy-Fwy': {'act': 0.44, 'sp': 0.0, 'fl': 90.5}, 'HOV': {'act': 1.0, 'sp': 1.0, 'fl': 124.0}, 'Mainline': {'act': 1.0, 'sp': 1.0, 'fl': 324.0}, 'Off Ramp': {'act': 0.51, 'sp': 0.0, 'fl': 37.0}, 'On Ramp': {'act': 0.59, 'sp': 0.0, 'fl': 35.0}}
+2024 meta {'Coll/Dist': {'act': 0.86, 'sp': 0.63, 'fl': 162.5}, 'Conventional Highway': {'act': 0.79, 'sp': 0.61, 'fl': 142.0}, 'Fwy-Fwy': {'act': 0.87, 'sp': 0.66, 'fl': 193.0}, 'HOV': {'act': 0.83, 'sp': 0.62, 'fl': 166.0}, 'Mainline': {'act': 0.83, 'sp': 0.63, 'fl': 177.0}, 'Off Ramp': {'act': 0.84, 'sp': 0.63, 'fl': 167.0}, 'On Ramp': {'act': 0.82, 'sp': 0.61, 'fl': 167.0}}
+2024 sorted {'Coll/Dist': {'act': 0.84, 'sp': 0.67, 'fl': 157.0}, 'Conventional Highway': {'act': 0.85, 'sp': 0.64, 'fl': 187.0}, 'Fwy-Fwy': {'act': 0.82, 'sp': 0.64, 'fl': 187.0}, 'HOV': {'act': 0.83, 'sp': 0.62, 'fl': 164.0}, 'Mainline': {'act': 0.83, 'sp': 0.62, 'fl': 175.0}, 'Off Ramp': {'act': 0.85, 'sp': 0.65, 'fl': 176.0}, 'On Ramp': {'act': 0.83, 'sp': 0.62, 'fl': 165.0}}
