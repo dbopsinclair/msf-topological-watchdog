@@ -93,4 +93,4 @@ The code is under the MIT License (see `LICENSE`). The files in `test_donnees_re
 
 ## Citation
 
-See `CITATION.cff`.
+See `CITATION.cff`. Version 1.0.0 is archived on Zenodo: [10.5281/zenodo.25721702](https://doi.org/10.5281/zenodo.25721702).

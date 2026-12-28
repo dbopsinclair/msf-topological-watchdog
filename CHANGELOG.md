@@ -1,6 +1,8 @@
 # Changelog
 
-## 1.0.0 (not released yet)
+## 1.0.0 (2026-12-28)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25721702
 
 - `test_donnees_reelles/`: road test repeated with TraffiDent version 8 (`LISEZMOI_v8.md`, `tables_v8/`, amendment 2 of the protocol). It replaces the first test, made with version 5, whose files are kept.
 - `verifications/`: exact check of Corollary 2, ties between edge costs, realized false-alarm rates of the turnover, scale of the two terms of the score.
