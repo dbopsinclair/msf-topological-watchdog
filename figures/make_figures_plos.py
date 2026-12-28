@@ -28,7 +28,7 @@ f, a = plt.subplots(figsize=(6, 4)); L = []
 for m, n, c, ls, mk in N:
     q = d[d.method == m].sort_values("far_target"); a.fill_between(q.far_target, q.lo, q.hi, color=c, alpha=.10, lw=0); a.plot(q.far_target, q.TPR, color=c, ls=ls, marker=mk, ms=5, lw=1.8, mec="white", mew=.6); L.append((q.TPR.iloc[-1], n))
 ends(a, 2.25, L, .034); a.set_xscale("log"); a.xaxis.set_major_locator(FixedLocator([.01, .02, .05, .1, .2, .5, 1, 2])); a.xaxis.set_minor_locator(NullLocator()); a.xaxis.set_major_formatter(FuncFormatter(lambda x, _: f"{x:g}"))
-a.set_xlim(.009, 2.15); a.set_ylim(.5, 1.03); a.set_xlabel("False alarms per 100 event-free steps (log scale)"); a.set_ylabel("Detection rate (TPR@10)"); clean(a); save(f, "roc")
+a.set_xlim(.009, 2.15); a.set_ylim(.5, 1.03); a.set_xlabel("Target false alarms per 100 event-free steps (log scale)"); a.set_ylabel("Detection rate (TPR@10)"); clean(a); save(f, "roc")
 # --- repair by budget
 s = pd.read_csv(P / "test_critere_externe/tables/repair_summary.csv").set_index(["method", "k"]); f, a = plt.subplots(figsize=(6, 3.3)); K = [5, 10, 20, 40]; T = []
 for k, n, c, ls, m in [("Changed_betweenness", "Changed, by betweenness", G1, "--", "D"), ("Changed_cheapest", "Changed, cheapest first", OR, "-", "s"), ("MSF", "MSF certificate", B, "-", "o"), ("CAD", "CAD", AQ, "-", "^"), ("Changed_random", "Changed, random order", G2, ":", "v")]:

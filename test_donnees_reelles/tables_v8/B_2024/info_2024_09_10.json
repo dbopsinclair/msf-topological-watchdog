@@ -1,0 +1,20 @@
+{
+ "pair": "2024:9-10",
+ "stations": 8582,
+ "edges": {
+  "road": 9277,
+  "knn": 30383
+ },
+ "cal": {
+  "accidents >= 30 min": 7526,
+  "matched to a station": 5850,
+  "isolated with a control": 3327,
+  "used": 200
+ },
+ "test": {
+  "accidents >= 30 min": 8422,
+  "matched to a station": 6648,
+  "isolated with a control": 3672,
+  "used": 300
+ }
+}

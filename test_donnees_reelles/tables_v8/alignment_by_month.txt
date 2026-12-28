@@ -1,0 +1,26 @@
+# January files (first check) and the 2023-2024 files
+2023_p03 (16972, 8928, 3) float32 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 209.48, 'On Ramp': 18.85}
+2023_p04 (16972, 8640, 3) float32 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 215.8, 'On Ramp': 19.01}
+2023_p05 (16972, 8928, 3) float32 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 216.65, 'On Ramp': 19.33}
+2023_p06 (16972, 8640, 3) float32 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 219.68, 'On Ramp': 19.53}
+2023_p07 (16972, 8928, 3) float32 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 214.34, 'On Ramp': 18.22}
+2023_p08 (16972, 8928, 3) float32 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 218.38, 'On Ramp': 18.82}
+2023_p09 (16972, 8640, 3) float32 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 216.57, 'On Ramp': 19.12}
+2023_p10 (16972, 8928, 3) float32 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 217.0, 'On Ramp': 19.11}
+2023_p11 (16972, 8640, 3) float32 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 211.55, 'On Ramp': 18.1}
+2023_p12 (16972, 8928, 3) float32 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 204.34, 'On Ramp': 17.04}
+2024_p02 (16972, 8352, 3) float64 | days 29 filled days 29 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 203.15, 'On Ramp': 6.76}
+2024_p03 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 210.36, 'On Ramp': 7.74}
+2024_p04 (16972, 8640, 3) float64 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 214.76, 'On Ramp': 7.57}
+2024_p05 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 218.7, 'On Ramp': 7.95}
+2024_p06 (16972, 8640, 3) float64 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 217.95, 'On Ramp': 6.5}
+2024_p07 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 215.09, 'On Ramp': 6.56}
+2024_p08 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 218.76, 'On Ramp': 6.88}
+2024_p09 (16972, 8640, 3) float64 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 0.99, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 210.52, 'On Ramp': 6.33}
+2024_p10 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 0.99, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 215.2, 'On Ramp': 6.39}
+2024_p11 (16972, 8640, 3) float64 | days 30 filled days 30 | speed share {'Mainline': 1.0, 'HOV': 0.99, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 208.96, 'On Ramp': 5.93}
+2024_p12 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 0.99, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 205.45, 'On Ramp': 5.49}
+2022_p01 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 0.97, 'HOV': 0.98, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 191.4, 'On Ramp': 7.23}
+2023_p01 (16972, 8928, 3) float32 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 196.35, 'On Ramp': 17.54}
+2023_p02 (16972, 8064, 3) float32 | days 28 filled days 28 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 208.52, 'On Ramp': 18.45}
+2024_p01 (16972, 8928, 3) float64 | days 31 filled days 31 | speed share {'Mainline': 1.0, 'HOV': 1.0, 'On Ramp': 0.0, 'Off Ramp': 0.0} | median flow {'Mainline': 199.61, 'On Ramp': 6.65}

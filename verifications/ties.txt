@@ -1,0 +1,6 @@
+case118 0.1 steps 300 forest differs 0 certificate differs 0
+case118 1.0 steps 300 forest differs 0 certificate differs 0
+case300 0.1 steps 300 forest differs 0 certificate differs 0
+case300 1.0 steps 300 forest differs 0 certificate differs 0
+case1354pegase 0.1 steps 100 forest differs 0 certificate differs 0
+case1354pegase 1.0 steps 100 forest differs 0 certificate differs 0

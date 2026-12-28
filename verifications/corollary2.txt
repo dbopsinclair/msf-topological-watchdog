@@ -1,0 +1,8 @@
+graphs 1458 integer weights 727 bad 0
+example: before ['AB', 'BC', 'CD'] after ['AB', 'AC', 'CD'] F1 certificate 1.0 F1 leaving 0.667
+case118 n 118 m 179 r 117 h 9 comps 1 inv 0.34636871508379885 F1 0.45251396648044695 leaving 0.6536312849162011 edges with tied cost 30 nonforest edges tied with path max 1
+  branches 186 in service 186 pairs 179 floored 0
+case300 n 300 m 409 r 299 h 90 comps 1 inv 0.26894865525672373 F1 0.560717196414018 leaving 0.7310513447432763 edges with tied cost 164 nonforest edges tied with path max 5
+  branches 411 in service 411 pairs 409 floored 1
+case1354pegase n 1354 m 1710 r 1353 h 628 comps 1 inv 0.2087719298245614 F1 0.6499025341130604 leaving 0.7912280701754386 edges with tied cost 466 nonforest edges tied with path max 0
+  branches 1991 in service 1991 pairs 1710 floored 1

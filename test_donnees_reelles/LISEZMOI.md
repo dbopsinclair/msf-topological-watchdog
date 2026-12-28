@@ -1,5 +1,7 @@
 # Test sur données réelles : XTraffic / TraffiDent (22/12/2026)
 
+> **Remplacé le 28/12/2026** par `LISEZMOI_v8.md` : la version 8 des données corrige 2023 et complète 2022 et 2024. Ce qui suit vaut pour la version 5 seulement et n'est plus utilisé dans l'article.
+
 ## 1. Ce qui est constaté
 
 **Données utilisables.** Archive Kaggle version 5, CC BY-NC 4.0, 9,962 Go (`xtraffic-metadata.json` du dépôt XAITraffic/XTraffic).
