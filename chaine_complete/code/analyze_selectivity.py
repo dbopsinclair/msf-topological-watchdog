@@ -19,7 +19,7 @@ for g, x in D.groupby(G, sort=False):
     J = {}
     for s in SIG:
         h, k = a["hit_" + s].astype(int), b["hit_" + s].astype(int); J[s] = h - k; u, v = int((J[s] > 0).sum()), int((J[s] < 0).sum())
-        sel.append((*g, s, h.mean(), k.mean(), J[s].mean(), u, v, binomtest(u, u + v).pvalue if u + v else 1., ((a[s] > b[s]) + .5 * (a[s] == b[s])).mean(), spearmanr(np.r_[a[s], b[s]], np.r_[la, lb]).statistic if np.ptp(np.r_[a[s], b[s]]) else np.nan))
+        sel.append((*g, s, h.mean(), k.mean(), J[s].mean(), u, v, binomtest(u, u + v).pvalue if u + v else 1., ((a[s] > b[s]) + .5 * (a[s] == b[s])).mean(), spearmanr(np.r_[a[s], b[s]], np.r_[la, lb]).statistic if len(np.unique(np.r_[a[s], b[s]])) > 1 else np.nan))
     for s in MSF:
         for o in OTHER: z = J[s] - J[o]; vs.append((*g, s, o, z.mean(), p_(z)))
 pd.DataFrame(desc, columns=G + "pairs cost_critical cost_redundant median_relative_cost_gap loss_critical loss_redundant share_loss_greater in_forest_critical in_forest_redundant bridges_critical bridges_redundant forest_unchanged_critical forest_unchanged_redundant".split()).round(6).to_csv(O / "selectivity_pairs.csv", index=False)

@@ -13,8 +13,8 @@ python -m venv .venv
 source .venv/bin/activate        # Windows PowerShell: .venv\Scripts\activate
 pip install -r requirements.txt pytest
 
-pytest -q                          # under a minute: simulates two streams again and compares them with the stored outputs
-python scripts/rebuild_tables.py   # about 3 minutes on 4 cores: recomputes 38 tables from the raw outputs and compares them
+pytest -q                          # about a minute: simulates streams again and compares them with the stored outputs
+python scripts/rebuild_tables.py   # about 3 minutes on 4 cores: recomputes 49 tables from the raw outputs and compares them
 ```
 
 `rebuild_tables.py` writes only in `work/` and returns an error if a table differs from the stored one. The first campaign's localization intervals can move by about 0.001 when it is simulated again (see `CHANGELOG.md`).
@@ -33,8 +33,9 @@ Table letters are those of the S1 File; A to M correspond to Tables S1 to S13 of
 | `test_donnees_reelles/` | road accidents | Table 9 |
 | `relecture_v2/`, `relecture_v3/` | additional checks, made after the results were known | Components of the score and repair task, Tables 7 and D |
 | `complements_v5/` | additional controls: thresholds on separate streams, CUSUM, detection delay, random ties | Detection and repair task, Tables K and L |
+| `chaine_complete/` | complete chain: alarm, then localization and repair at the step of the alarm; failures of equal amplitude on critical and redundant edges | New experiments, December 28, 2026; not yet in the article |
 | `figures/` | scripts of the figures; `make_example.py` computes the small example of the introduction | Figures 1 to 5 |
-| `raw/` | per-stream outputs of the confirmatory and robustness campaigns; per-stream table and event-free calibration streams of the first campaign; 240 separate event-free streams (`calibration_v5.npz`) | Input of `rebuild_tables.py`; forest changes without any event |
+| `raw/` | per-stream outputs of the confirmatory and robustness campaigns; per-stream table and event-free calibration streams of the first campaign; 240 separate event-free streams (`calibration_v5.npz`); outputs of `chaine_complete/` | Input of `rebuild_tables.py`; forest changes without any event |
 | `tests/`, `scripts/` | automatic checks | |
 | `previous_version/` | package published here in July 2026 for an earlier version of the article | Not used by the article |
 
@@ -65,11 +66,11 @@ python external.py ../../test_lambda2_msf/tables/thresholds.json repair_runs.csv
 
 For the confirmatory campaign and the other experiments, follow the `LISEZMOI.md` of each folder.
 
-All seeds are fixed in the code. Offsets: first campaign 10 000; confirmatory campaign 50 000 000; repair task 60 000 000; robustness 70 000 000; compensated events 90 000 000; separate event-free streams 110 000 000.
+All seeds are fixed in the code. Offsets: first campaign 10 000; confirmatory campaign 50 000 000; repair task 60 000 000; robustness 70 000 000; compensated events 90 000 000; separate event-free streams 110 000 000; complete chain 130 000 000 and 140 000 000; critical and redundant edges 150 000 000.
 
 ## Protocols
 
-`test_critere_externe/PROTOCOLE.md`, `robustesse/PROTOCOLE.md`, `temoin_somme_couts/PROTOCOLE.md` and `complements_v5/PROTOCOLE.md` were written before the corresponding main runs. They were not registered publicly before these runs, so this order cannot be verified independently. Deviations are stated in the files.
+`test_critere_externe/PROTOCOLE.md`, `robustesse/PROTOCOLE.md`, `temoin_somme_couts/PROTOCOLE.md` and `complements_v5/PROTOCOLE.md` were written before the corresponding main runs. They were not registered publicly before these runs, so this order cannot be verified independently. `chaine_complete/PROTOCOLE.md` was pushed here with its code before its main runs (commit `3131db0`). Deviations are stated in the files.
 
 ## Third-party data
 

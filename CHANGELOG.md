@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `chaine_complete/`: evaluation of the complete monitoring chain at the step of the alarm, and comparison of failures of equal amplitude on critical and redundant edges. The protocol was pushed before the main runs. No earlier result changes.
+
 ## 1.0.0
 
 - Code, protocols, tables and raw outputs of the critical evaluation. The package published in July 2026 is kept in `previous_version/`.
