@@ -5,11 +5,11 @@ type: software
 authors:
   - family-names: "Dagha Namekong"
     given-names: "Sinclair"
+    orcid: "https://orcid.org/0009-0000-5667-1426"
   - family-names: "Wadoufey"
     given-names: "Abbel"
   - family-names: "Paul"
     given-names: "Dayang"
 repository-code: "https://github.com/dbopsinclair/msf-topological-watchdog"
 version: "1.0.0"
-date-released: "2026-12-25"
 license: MIT

@@ -38,3 +38,26 @@
 **Contrôle préalable ajouté.** Étude d'événement sans graphe : les vitesses baissent-elles autour de l'incident ? Si non, le test n'est pas interprétable.
 
 **Inchangé.** Graphes, poids, seuils, rayon, fenêtre, mesures, sous-groupe visible.
+
+---
+# Amendement 2 (28/12/2026), écrit APRÈS le contrôle des fichiers de la version 8 et AVANT tout calcul de méthode sur cette version
+
+**Raison.** La version 8 de l'archive corrige les données. Sur quatre mois contrôlés (janvier 2022, janvier et février 2023, janvier 2024), 97 à 100 % des voies principales et 0 % des bretelles ont une vitesse, et tous les jours sont remplis. Les anciens résultats (version 5, 12 jours de 2024) sont déjà connus au moment où j'écris ceci.
+
+**Deux analyses.**
+- **A. Plan initial, tel quel :** 2023, district 4, calibration en janvier, évaluation en février, 600 cas au plus par mois.
+- **B. Analyse principale :** tous les districts, six paires de mois consécutifs (janvier-février, mars-avril, ..., novembre-décembre). Le premier mois sert au profil habituel et aux seuils, le second à l'évaluation. 200 cas de calibration et 300 cas d'évaluation au plus par paire, tirés au hasard. Faite sur 2024, puis répétée séparément sur 2023.
+
+**Témoins.** Retour à la règle initiale : même lieu, même heure, une à trois semaines avant ou après, dans le même mois, quatre témoins au plus.
+
+**Comparaisons principales, fixées d'avance.** Graphe `road`, tous les accidents, différence d'AUC : score MSF moins EdgeDiff, et score MSF moins λ2. Les autres comparaisons sont secondaires.
+
+**Intervalles de confiance.** Bootstrap par jour d'accident (et non par accident), car les accidents d'un même jour sont liés.
+
+**Mesures ajoutées.**
+- Part de tous les accidents où le certificat touche l'incident, un certificat vide comptant comme un échec.
+- Chaîne complète : au premier pas où λ2 dépasse son seuil, le certificat MSF de ce pas touche-t-il l'incident ? Comparaison avec l'unique arête de plus grande variation de coût au même pas, et avec une arête tirée au hasard.
+
+**Contrôles.** Alignement de chaque mois utilisé (vitesse par type de voie) et étude d'événement sans graphe.
+
+**Inchangé.** Graphes, poids, rayon, fenêtre, scores, définition d'un accident (30 min ou plus), sous-groupe visible, code des méthodes.

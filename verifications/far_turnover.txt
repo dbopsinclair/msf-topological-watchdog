@@ -1,0 +1,7 @@
+ba 65668 distinct d_H 13 FAR at thr [(0.02, np.float64(0.0122)), (0.1, np.float64(0.0396)), (0.5, np.float64(0.134))]
+er 68398 distinct d_H 15 FAR at thr [(0.02, np.float64(0.019)), (0.1, np.float64(0.0687)), (0.5, np.float64(0.2515))]
+rgg 65891 distinct d_H 24 FAR at thr [(0.02, np.float64(0.0061)), (0.1, np.float64(0.0607)), (0.5, np.float64(0.3293))]
+ws 67641 distinct d_H 15 FAR at thr [(0.02, np.float64(0.0044)), (0.1, np.float64(0.0931)), (0.5, np.float64(0.3179))]
+0.02 d_H at first realized rate >= target [0.04  0.069 0.023 0.025] mean 0.0391 TPR 0.5607
+0.1 d_H at first realized rate >= target [0.134 0.251 0.156 0.318] mean 0.2149 TPR 0.6083
+0.5 d_H at first realized rate >= target [0.568 0.816 0.686 0.893] mean 0.7407 TPR 0.6655
