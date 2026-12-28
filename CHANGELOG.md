@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `validation_cad_deltacon/`: CAD and DeltaCon compared with the published results. CAD is confirmed. DeltaCon follows the printed formula, which differs from the authors' code; the effect of their coefficients is measured. No earlier table is changed.
 - `chaine_complete/`: evaluation of the complete monitoring chain at the step of the alarm, and comparison of failures of equal amplitude on critical and redundant edges. The protocol was pushed before the main runs. No earlier result changes.
 
 ## 1.0.0

@@ -1,0 +1,5 @@
+case,drift,hit_CAD,hit_DeltaCon,hit_CAD_v6,hit_DeltaCon_v6
+case118,low,1.0,0.1229,1.0,1.0
+case118,mid,1.0,0.0447,1.0,0.9218
+case1354pegase,low,0.9965,0.0281,0.9965,0.686
+case1354pegase,mid,0.9965,0.0029,0.9965,0.3088

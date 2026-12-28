@@ -1,0 +1,66 @@
+comparison,method,published_edges,our_edges,published_nodes,our_nodes,edges_identical,nodes_identical
+K5-m2K5,CAD (article v6),3-4=3-5,3-4=3-5,"3,4=5","3,4=5",True,True
+K5-m2K5,CADwalk,3-4=3-5,3-4=3-5,"3,4=5","3,4=5",True,True
+K5-m2K5,CADres,3-4=3-5,3-4=3-5,"3,4=5","3,4=5",True,True
+K5-m2K5,DeltaCon-Attr (article v6),3-4=3-5,3-4=3-5,"3,4=5","3,4=5",True,True
+K5-m2K5,"DeltaCon-Attr, bound h",3-4=3-5,3-4=3-5,"3,4=5","3,4=5",True,True
+B10-mB10+mmB10,CAD (article v6),"5-6,6-7","5-6,6-7","6,5,7","6,5,7",True,True
+B10-mB10+mmB10,CADwalk,"5-6,6-7","5-6,6-7","6,5,7","5=6,7",True,False
+B10-mB10+mmB10,CADres,"5-6,6-7","5-6,6-7","6,5,7","6,5,7",True,True
+B10-mB10+mmB10,DeltaCon-Attr (article v6),"5-6,6-7","5-6,6-7","6,5,7","5,6,7",True,False
+B10-mB10+mmB10,"DeltaCon-Attr, bound h","5-6,6-7","5-6,6-7","6,5,7","6,5,7",True,True
+L10-mL10+mmL10,CAD (article v6),"5-6,4-5","5-6,4-5","5,6,4","5,6,4",True,True
+L10-mL10+mmL10,CADwalk,"5-6,4-5","5-6,4-5","5,6,4","5=6,4",True,False
+L10-mL10+mmL10,CADres,"5-6,4-5","5-6,4-5","5,6,4","5,6,4",True,True
+L10-mL10+mmL10,DeltaCon-Attr (article v6),"5-6,4-5","5-6,4-5","6,5,4","6,5,4",True,True
+L10-mL10+mmL10,"DeltaCon-Attr, bound h","5-6,4-5","5-6,4-5","6,5,4","6,5,4",True,True
+S5-mS5,CAD (article v6),1-5,1-5,1=5,1=5,True,True
+S5-mS5,CADwalk,1-5,1-5,1=5,1=5,True,True
+S5-mS5,CADres,1-5,1-5,1=5,1=5,True,True
+S5-mS5,DeltaCon-Attr (article v6),1-5,1-5,"5,1","5,1",True,True
+S5-mS5,"DeltaCon-Attr, bound h",1-5,1-5,"5,1","5,1",True,True
+mK100-w5K100,CAD (article v6),"6-9,3-4","6-9,3-4","6=9,3=4","6=9,3=4",True,True
+mK100-w5K100,CADwalk,"6-9,3-4","6-9,3-4","6=9,3=4","6=9,3=4",True,True
+mK100-w5K100,CADres,"6-9,3-4","6-9,3-4","6=9,3=4","6=9,3=4",True,True
+mK100-w5K100,DeltaCon-Attr (article v6),"6-9,3-4","3-4,6-9","6=9,3=4","3=4,6=9",False,False
+mK100-w5K100,"DeltaCon-Attr, bound h","6-9,3-4","6-9,3-4","6=9,3=4","6=9,3=4",True,True
+K100-m3K100,CAD (article v6),"7-80=7-81,4-5","7-80=7-81,4-5","7,80=81,4=5","7,80=81,4=5",True,True
+K100-m3K100,CADwalk,"7-80=7-81,4-5","7-80=7-81,4-5","7,80=81,4=5","7,80=81,4=5",True,True
+K100-m3K100,CADres,"7-80=7-81,4-5","7-80=7-81,4-5","7,80=81,4=5","7,80=81,4=5",True,True
+K100-m3K100,DeltaCon-Attr (article v6),"7-80=7-81,4-5","7-80=7-81,4-5","7,80=81,4=5","7,4=5,80=81",True,False
+K100-m3K100,"DeltaCon-Attr, bound h","7-80=7-81,4-5","7-80=7-81,4-5","7,80=81,4=5","7,80=81,4=5",True,True
+K100-m10K100,CAD (article v6),first: 80-*,"80-82=80-84=80-86=80-88=80-90=80-92,30-50=30-60=30-70,1-4","80,30,then 80's partners","80,30,82=84=86=88=90=92,50=60=70,1=4",False,False
+K100-m10K100,CADwalk,first: 80-*,"80-82=80-84=80-86=80-88=80-90=80-92,30-50=30-60=30-70,1-4","80,30,then 80's partners","80,30,82=84=86=88=90=92,50=60=70,1=4",False,False
+K100-m10K100,CADres,first: 80-*,"80-82=80-84=80-86=80-88=80-90=80-92,30-50=30-60=30-70,1-4","80,30,then 80's partners","80,30,82=84=86=88=90=92,50=60=70,1=4",False,False
+K100-m10K100,DeltaCon-Attr (article v6),,"80-82=80-84=80-86=80-88=80-90=80-92,30-50=30-60=30-70,1-4","80,30,then 80's partners","80,30,1=4,50=60=70,82=84=86=88=90=92",False,False
+K100-m10K100,"DeltaCon-Attr, bound h",,"80-82=80-84=80-86=80-88=80-90=80-92,30-50=30-60=30-70,1-4","80,30,then 80's partners","80,30,82=84=86=88=90=92,50=60=70,1=4",False,False
+w2P100-w5P100,CAD (article v6),"6-7,3-4","6-7,3-4","6=7,3=4","6=7,3=4",True,True
+w2P100-w5P100,CADwalk,"6-7,3-4","6-7,3-4","6=7,3=4","6=7,3=4",True,True
+w2P100-w5P100,CADres,"6-7,3-4","6-7,3-4","6=7,3=4","6=7,3=4",True,True
+w2P100-w5P100,DeltaCon-Attr (article v6),"6-7,3-4","6-7,3-4",6/7 then 3/4,"6,7,3,4",True,False
+w2P100-w5P100,"DeltaCon-Attr, bound h","6-7,3-4","6-7,3-4",6/7 then 3/4,"6,7,4,3",True,False
+w20B200-m3B200,CAD (article v6),"100-101,101-150,2-4","100-101,2-4=101-150","101,100,150,2=4","101,100,2=4=150",False,False
+w20B200-m3B200,CADwalk,"100-101,101-150,2-4","100-101,2-4=101-150","101,100,150,2=4","100=101,2=4=150",False,False
+w20B200-m3B200,CADres,"100-101,101-150,2-4","100-101,2-4=101-150","101,100,150,2=4","101,100,2=4=150",False,False
+w20B200-m3B200,DeltaCon-Attr (article v6),"100-101,101-150,2-4","100-101,101-150,2-4","101,100,150,2=4","100,101,150,2=4",True,False
+w20B200-m3B200,"DeltaCon-Attr, bound h","100-101,101-150,2-4","100-101,101-150,2-4","101,100,150,2=4","101,100,150,2=4",True,True
+S100-m3S100,CAD (article v6),1-4=1-67=1-81,1-4=1-67=1-81,"1,4=67=81","1,4=67=81",True,True
+S100-m3S100,CADwalk,1-4=1-67=1-81,1-4=1-67=1-81,"1,4=67=81","1,4=67=81",True,True
+S100-m3S100,CADres,1-4=1-67=1-81,1-4=1-67=1-81,"1,4=67=81","1,4=67=81",True,True
+S100-m3S100,DeltaCon-Attr (article v6),1-4=1-67=1-81,1-4=1-67=1-81,"4=67=81,1","1,4=67=81",True,False
+S100-m3S100,"DeltaCon-Attr, bound h",1-4=1-67=1-81,1-4=1-67=1-81,"4=67=81,1","4=67=81,1",True,True
+wS100-m3S100,CAD (article v6),"1-4=1-67,1-81","1-4=1-67,1-81","1,4=67,81","1,4=67,81",True,True
+wS100-m3S100,CADwalk,"1-4=1-67,1-81",1-4=1-67=1-81,"1,4=67,81","1,4=67=81",False,False
+wS100-m3S100,CADres,"1-4=1-67,1-81","1-4=1-67,1-81","1,4=67,81","1,4=67,81",True,True
+wS100-m3S100,DeltaCon-Attr (article v6),"1-81,1-4=1-67","1-81,1-4=1-67","81,4=67,1","81,1,4=67",True,False
+wS100-m3S100,"DeltaCon-Attr, bound h","1-81,1-4=1-67","1-81,1-4=1-67","81,4=67,1","81,4=67,1",True,True
+Custom18-m2Custom18,CAD (article v6),"17-18,10-11","17-18,10-11","18,17,10,11","17=18,10=11",True,False
+Custom18-m2Custom18,CADwalk,"17-18,10-11",10-11=17-18,"18,17,10,11",10=11=17=18,False,False
+Custom18-m2Custom18,CADres,"17-18,10-11","17-18,10-11","18,17,10,11","17=18,10=11",True,False
+Custom18-m2Custom18,DeltaCon-Attr (article v6),"10-11,17-18","10-11,17-18","11,10,18,17","11,10,18,17",True,True
+Custom18-m2Custom18,"DeltaCon-Attr, bound h","10-11,17-18","10-11,17-18","11,10,18,17","11,10,18,17",True,True
+Custom18-m2Custom18b,CAD (article v6),"5-6,17-18","5-6,17-18","5=6,17=18","5=6,17=18",True,True
+Custom18-m2Custom18b,CADwalk,"5-6,17-18","17-18,5-6","5=6,17=18","17=18,5=6",False,False
+Custom18-m2Custom18b,CADres,"5-6,17-18","5-6,17-18","5=6,17=18","5=6,17=18",True,True
+Custom18-m2Custom18b,DeltaCon-Attr (article v6),"5-6,17-18","5-6,17-18","5,6,18,17","5,6,18,17",True,True
+Custom18-m2Custom18b,"DeltaCon-Attr, bound h","5-6,17-18","5-6,17-18","5,6,18,17","5,6,18,17",True,True
