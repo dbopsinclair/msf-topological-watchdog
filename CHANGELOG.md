@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `validation_cad_deltacon/`: CAD and DeltaCon compared with the published results. CAD is confirmed. DeltaCon follows the printed formula, which differs from the authors' code; the effect of their coefficients is measured. No earlier table is changed.
+
 ## 1.0.0
 
 - Code, protocols, tables and raw outputs of the critical evaluation. The package published in July 2026 is kept in `previous_version/`.

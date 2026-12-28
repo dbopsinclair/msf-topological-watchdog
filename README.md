@@ -33,6 +33,7 @@ Table letters are those of the S1 File; A to M correspond to Tables S1 to S13 of
 | `test_donnees_reelles/` | road accidents | Table 9 |
 | `relecture_v2/`, `relecture_v3/` | additional checks, made after the results were known | Components of the score and repair task, Tables 7 and D |
 | `complements_v5/` | additional controls: thresholds on separate streams, CUSUM, detection delay, random ties | Detection and repair task, Tables K and L |
+| `validation_cad_deltacon/` | CAD and DeltaCon against the published results and the code of the DeltaCon authors; effect on the tables | not in the article yet |
 | `figures/` | scripts of the figures; `make_example.py` computes the small example of the introduction | Figures 1 to 5 |
 | `raw/` | per-stream outputs of the confirmatory and robustness campaigns; per-stream table and event-free calibration streams of the first campaign; 240 separate event-free streams (`calibration_v5.npz`) | Input of `rebuild_tables.py`; forest changes without any event |
 | `tests/`, `scripts/` | automatic checks | |
