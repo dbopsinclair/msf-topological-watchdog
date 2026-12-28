@@ -12,7 +12,7 @@ import numpy as np, pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "work").resolve()
-LOC, ROB, SUM, EXT, V5, CONF = (ROOT / d for d in ("test_lambda2_msf", "robustesse", "temoin_somme_couts", "test_critere_externe", "complements_v5", "redaction_article1/confirmation"))
+LOC, ROB, SUM, EXT, V5, CHAIN, CONF = (ROOT / d for d in ("test_lambda2_msf", "robustesse", "temoin_somme_couts", "test_critere_externe", "complements_v5", "chaine_complete", "redaction_article1/confirmation"))
 ROAD = ROOT / "test_donnees_reelles/tables"
 
 
@@ -35,10 +35,10 @@ def compare(new, ref):
 
 
 def main():
-    for d in ("confirm", "robust", "out/robust", "out/terms", "out/v5", "out/external", "out/road"): (WORK / d).mkdir(parents=True, exist_ok=True)
+    for d in ("confirm", "robust", "out/robust", "out/terms", "out/v5", "out/external", "out/road", "out/chain"): (WORK / d).mkdir(parents=True, exist_ok=True)
     for name, d in (("confirmatory_campaign", "confirm"), ("robustness", "robust")):
         with tarfile.open(ROOT / f"raw/{name}.tar.gz") as t: t.extractall(WORK / d, filter="data")
-    for d in (LOC, ROB, SUM, EXT, V5):
+    for d in (LOC, ROB, SUM, EXT, V5, CHAIN):
         for p in (d / "code").iterdir():
             if p.suffix in (".py", ".json"): shutil.copy(p, WORK)
     shutil.copy(CONF / "confirm.py", WORK); shutil.copy(EXT / "tables/repair_runs.csv", WORK / "out/external")
@@ -49,10 +49,11 @@ def main():
             ("ties_summary.py", V5 / "tables/repair_ties.csv", EXT / "tables/repair_runs.csv", "out/v5/repair_ties_summary.csv"),
             ("rgg_skew.py", EXT / "tables/repair_runs.csv", "out/v5/rgg_skew.csv"), ("analyze_external.py", "out/external"),
             ("day_bootstrap.py", ROAD, ROB / "tables/road_case_day.csv", "out/road/road_paired_by_day.csv"),
-            ("road_day_intervals.py", ROAD / "localization_cases.csv", ROB / "tables/road_case_day.csv", "out/road/road_day_intervals.csv")]
+            ("road_day_intervals.py", ROAD / "localization_cases.csv", ROB / "tables/road_case_day.csv", "out/road/road_day_intervals.csv"),
+            ("analyze_chain.py", ROOT / "raw/chaine_complete", "out/chain"), ("analyze_selectivity.py", ROOT / "raw/chaine_complete", "out/chain"), ("weak_events.py", "robust/main", "out/chain/chain_weak_events.csv")]
     with ThreadPoolExecutor(min(3, os.cpu_count() or 1)) as ex:
         for f in [ex.submit(run, *j) for j in jobs]: f.result()
-    refs = {"robust": [ROB / "tables"], "terms": [SUM / "tables"], "v5": [V5 / "tables"], "confirm": [CONF], "external": [EXT / "tables"], "road": [ROB / "tables", SUM / "tables"]}
+    refs = {"robust": [ROB / "tables"], "terms": [SUM / "tables"], "v5": [V5 / "tables"], "confirm": [CONF], "external": [EXT / "tables"], "road": [ROB / "tables", SUM / "tables"], "chain": [CHAIN / "tables"]}
     bad = n = 0; print("\nlargest difference with the stored table")
     for d, where in refs.items():
         for p in sorted((WORK / "out" / d).glob("*.csv")):
